@@ -533,14 +533,14 @@ h2 {
    recolored to the cyan family used by the sub-nav and scroll indicator.
 
    Scope: direct or near-direct h2's inside <main> get the treatment;
-   deeper-nested h2's (form widget headings like NewsletterSignup's
-   "Subscribe to writing", or the deeply-nested .marquee-title in
-   MarqueeFeature) keep their natural sizing. Unlike the wide-measure
+   deeper-nested h2's (form widget headings, or the deeply-nested
+   .marquee-title in MarqueeFeature) keep their natural sizing. Unlike the wide-measure
    rule above, this DOESN'T exclude `narrow-measure` pages — Sean direction:
    "all pages" get the drawer h2 treatment regardless of measure mode.
-   On /subscribe the h2's are full-width (no max-width constraint from
-   wide-measure), so the drawer spans the full content area; the snug
-   feel comes from the drawer's own slim padding, not the width.
+   On narrow-measure pages the h2's are full-width (no max-width
+   constraint from wide-measure), so the drawer spans the full content
+   area; the snug feel comes from the drawer's own slim padding, not the
+   width.
 
    Opt-out: `.full-bleed` h2's keep their existing per-page treatments
    (homepage hero-tagline, Recent heading).
@@ -914,7 +914,7 @@ p { max-width: var(--measure); }
 
    Opt-out scope: `<main class="narrow-measure">` (set via BaseLayout's
    `narrowMeasure={true}` prop) short-circuits this rule for the whole
-   page — used on /reach-out and /subscribe where forms drive the page
+   page — used on /reach-out where the form drive the page
    and intro paragraphs read tighter at the 65ch left-aligned default.
 
    Specificity note: the `:not(.full-bleed)` at the end of each compound

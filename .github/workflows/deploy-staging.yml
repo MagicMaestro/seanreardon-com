@@ -98,8 +98,6 @@ jobs:
           # PUBLIC_* env vars get baked into the build at this step.
           # These are not secrets — they're visible in the rendered HTML.
           # Real secrets (API keys, tokens) go in GitHub Secrets without the PUBLIC_ prefix.
-          PUBLIC_LISTMONK_HOST: ${{ vars.PUBLIC_LISTMONK_HOST || 'https://lists.seanreardon.com' }}
-          PUBLIC_LISTMONK_LIST_UUID: ${{ vars.PUBLIC_LISTMONK_LIST_UUID }}
           PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.PUBLIC_TURNSTILE_SITE_KEY }}
           # SPR-0084: PreviewBanner reads this at build time. Empty/unset =>
           # banner doesn't render. Computed in the "Compute preview label"
