@@ -48,10 +48,8 @@ jobs:
           # PUBLIC_* env vars get baked into the build at this step. These
           # are NOT secrets — they're visible in the rendered HTML. Real
           # secrets (API keys, tokens) go in GitHub Secrets without the
-          # PUBLIC_ prefix. Production uses the same Listmonk / Turnstile
-          # values as staging (single instances serving both environments).
-          PUBLIC_LISTMONK_HOST: ${{ vars.PUBLIC_LISTMONK_HOST || 'https://lists.seanreardon.com' }}
-          PUBLIC_LISTMONK_LIST_UUID: ${{ vars.PUBLIC_LISTMONK_LIST_UUID }}
+          # PUBLIC_ prefix. Production uses the same Turnstile value as
+          # staging (one instance serving both environments).
           PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.PUBLIC_TURNSTILE_SITE_KEY }}
         run: npm run build
 

@@ -21,7 +21,7 @@ interface Props {
      search). Default false — pages opt IN by passing searchable={true}.
      The opted-in set is intentionally narrow per `decisions/ai-features-v1.md`
      decision 9: writing posts + about/static pages only. Listing pages,
-     utility pages (search, subscribe, reach-out, 404), and work entries
+     utility pages (search, reach-out, 404), and work entries
      stay out so the index reflects substantive content, not navigation.
      The same corpus rule governs the MiniLM AI-search index — kept in
      sync via `src/lib/search/chunker.ts`'s STATIC_PAGES list and the
@@ -34,7 +34,7 @@ interface Props {
      that scope-limits indexing to the article body, excluding nav/footer/
      page-title from the index. */
   searchable?: boolean;
-  /* Pages that lean on a form widget (currently /reach-out and /subscribe)
+  /* Pages that lean on a form widget (currently /reach-out)
      opt OUT of the site-wide wide-measure rule (`--measure-wide: 75%`,
      centered) and revert to the tighter `--measure: 65ch` left-aligned
      setting for their intro paragraphs and supporting copy. Adds a
